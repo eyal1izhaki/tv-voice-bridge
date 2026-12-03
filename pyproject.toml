@@ -1,13 +1,9 @@
 [project]
 name = "tv-voice-bridge"
-version = "1.3.1"
+version = "1.4.0-alpha.1"
 description = "Home Assistant browser microphone bridge to paired Android TVs"
 requires-python = ">=3.14.2"
 license = "MIT"
-
-[tool.coverage.run]
-# Required by the coverage badge action, which reads the data in another container.
-relative_files = true
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
